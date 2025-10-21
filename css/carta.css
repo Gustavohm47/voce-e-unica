@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap');
+
+body {
+  background: linear-gradient(180deg, #fff0f6, #ffe1ed);
+  font-family: 'Nunito', sans-serif;
+  color: #ff4f9b;
+  padding: 20px;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.btn.back {
+  display: inline-block;
+  background: #ff7eb9;
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.btn.back:hover {
+  background: #ff5ca1;
+}
+
+.letter-container {
+  background: #fff;
+  border-radius: 25px;
+  padding: 25px;
+  box-shadow: 0 0 20px rgba(255, 105, 180, 0.3);
+  max-width: 500px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.letter-container h2 {
+  margin-bottom: 15px;
+  color: #ff5fa7;
+}
+
+.letter-content {
+  line-height: 1.6;
+  text-align: left;
+  color: #ff6fae;
+  margin-bottom: 25px;
+}
+
+.placeholder {
+  opacity: 0.8;
+}
+
+.signature {
+  border-top: 2px dashed #ffc0cb;
+  padding-top: 15px;
+  color: #ff5fa7;
+}
+
+.floating-heart {
+  position: fixed;
+  bottom: 0;
+  font-size: 20px;
+  animation: float 5s linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes float {
+  0% { transform: translateY(0) scale(1); opacity: 0.7; }
+  100% { transform: translateY(-600px) scale(1.5); opacity: 0; }
+}
+/* --- Galeria de imagens fofas --- */
+.gallery {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.gallery h3 {
+  color: #ff69b4;
+  margin-bottom: 15px;
+  font-family: "Comic Sans MS", cursive;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+  justify-items: center;
+}
+
+.photo-grid figure {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(255, 192, 203, 0.5);
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.photo-grid figure:hover {
+  transform: scale(1.05);
+}
+
+.photo-grid img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-bottom: 2px solid #ffd6e7;
+}
+
+.photo-grid figcaption {
+  font-size: 0.85rem;
+  color: #ff6fae;
+  padding: 6px;
+  background: #fff0f6;
+  text-align: center;
+}

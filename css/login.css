@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Nunito', sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, #ffd6e8 0%, #ffe6f2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.login-container {
+  background: #fff;
+  border-radius: 25px;
+  padding: 30px 25px;
+  box-shadow: 0 0 25px rgba(255, 105, 180, 0.3);
+  width: 100%;
+  max-width: 370px;
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+.header img.icon {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+.header h2 {
+  color: #ff5ca1;
+  font-size: 1.5rem;
+}
+
+.header p {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 20px;
+  border: 2px solid #ffc0cb;
+  outline: none;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+form input:focus {
+  border-color: #ff7eb9;
+  box-shadow: 0 0 8px #ffc0cb;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 20px;
+  background: #ff7eb9;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff5ca1;
+  transform: scale(1.05);
+}
+
+.hint {
+  display: block;
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 6px;
+}
+
+.error {
+  color: #ff477e;
+  font-weight: bold;
+  margin-top: 10px;
+  display: none;
+}
+
+.error.show {
+  display: block;
+  animation: shake 0.4s;
+}
+
+.memory {
+  margin-top: 25px;
+}
+
+.memory img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 0 12px rgba(255, 182, 193, 0.5);
+  margin-bottom: 8px;
+}
+
+.memory p {
+  color: #ff6fae;
+  font-size: 0.9rem;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
